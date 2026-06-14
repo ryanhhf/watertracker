@@ -1,0 +1,2 @@
+import './style.css';
+let c=parseInt(localStorage.getItem('water')||'0'); const u=()=>{document.getElementById('count').innerText=c+' / 8 glasses';document.getElementById('fill').style.height=Math.min((c/8)*100,100)+'%';localStorage.setItem('water',c);}; u(); document.getElementById('add').onclick=()=>{c++;u();}; document.getElementById('reset').onclick=()=>{c=0;u();};
